@@ -1,12 +1,14 @@
-# iptv-list
-自用 IPTV 直播源 m3u 列表
+## iptv-list
+## 自用 IPTV 直播源 m3u 列表
+
+## 测试地是中国四川，其他地方不知道能不能用
 
 ## 订阅地址
 ✅ 加速订阅（推荐，国内优先）
 
 https://gh-proxy.com/https://raw.githubusercontent.com/guangzhongliou/iptv-list/refs/heads/main/IPTV-list.m3u
 
-🔗 原始地址（无代理，部分网络无法访问）
+ ## 原始地址（无代理，部分网络无法访问）
 
 https://raw.githubusercontent.com/guangzhongliou/iptv-list/refs/heads/main/IPTV-list.m3u
 
