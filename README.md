@@ -3,8 +3,11 @@
 
 ## 订阅地址
 ✅ 加速订阅（推荐，国内优先）
+
 https://gh-proxy.com/https://raw.githubusercontent.com/guangzhongliou/iptv-list/refs/heads/main/IPTV-list.m3u
+
 🔗 原始地址（无代理，部分网络无法访问）
+
 https://raw.githubusercontent.com/guangzhongliou/iptv-list/refs/heads/main/IPTV-list.m3u
 
 ## 使用说明
